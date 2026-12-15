@@ -1,0 +1,5 @@
+Model,Best CV ROC-AUC,Best Parameters
+Logistic Regression,0.9111370111370112,"{'model__C': 0.1, 'model__solver': 'liblinear'}"
+Random Forest,0.9103988603988604,"{'model__max_depth': 4, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 4, 'model__n_estimators': 200}"
+Artificial Neural Network,0.869062419062419,"{'model__activation': 'tanh', 'model__alpha': 0.0001, 'model__hidden_layer_sizes': (32, 16)}"
+Decision Tree,0.8527583527583527,"{'model__max_depth': 3, 'model__min_samples_leaf': 1, 'model__min_samples_split': 2}"
