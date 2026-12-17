@@ -64,7 +64,7 @@ Logistic Regression achieved the highest test accuracy of 85.25% and ROC-AUC of 
 - ## Project Visualizations
 
 ### 1. Target Distribution
-![Target Distribution](graphs/target_distribution.png)
+![Target Distribution](graphs/Age Distribution by Target.png)
 
 ### 2. Correlation Heatmap
 ![Correlation Heatmap](graphs/correlation_heatmap.png)
