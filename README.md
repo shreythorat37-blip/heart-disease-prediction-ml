@@ -61,5 +61,25 @@ Logistic Regression achieved the highest test accuracy of 85.25% and ROC-AUC of 
 - Develop an interactive demonstration interface.
 - Perform further validation and fairness analysis.
 
+- ## Project Visualizations
+
+### 1. Target Distribution
+![Target Distribution](graphs/target_distribution.png)
+
+### 2. Correlation Heatmap
+![Correlation Heatmap](graphs/correlation_heatmap.png)
+
+### 3. Age Distribution
+![Age Distribution](graphs/age_distribution.png)
+
+### 4. Model Comparison
+![Model Comparison](graphs/model_comparison.png)
+
+### 5. Confusion Matrices
+![Confusion Matrices](graphs/confusion_matrices.png)
+
+### 6. ROC Curves
+![ROC Curves](graphs/roc_curves.png)
+
 ## Disclaimer
 This project is developed for academic and educational purposes only. It is not clinically validated and must not be used for medical diagnosis or treatment.
